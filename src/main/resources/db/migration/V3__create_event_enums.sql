@@ -1,0 +1,4 @@
+--V3__create_event_enums
+
+CREATE TYPE eventStatusEnum AS ENUM ('OPEN','COMPLETED','RESCHEDULED');
+CREATE TYPE eventTypeEnum AS ENUM ('SHOW','LECTURE','CONFERENCE','WORKSHOP','BOOTCAMP');
